@@ -1,0 +1,59 @@
+[
+    {
+        "id": "indus-farm-lands",
+        "title": "Indus Farm Lands",
+        "location": "Zaheerabad",
+        "status": "ongoing",
+        "category": "Land Development",
+        "metrics": [
+            "134,000 SFT",
+            "10 Luxury Villas",
+            "From Scratch"
+        ],
+        "description": "A massive gated community development transforming raw land into a high-value community asset.",
+        "image": "/images/FRONT VIEW.jpg.jpeg"
+    },
+    {
+        "id": "4800-duplex-villa-shanky",
+        "title": "4800 SFT Duplex Villa",
+        "location": "Shankerpally",
+        "status": "ongoing",
+        "category": "Construction",
+        "metrics": [
+            "4,800 SFT",
+            "5 BHK Duplex",
+            "Under Construction"
+        ],
+        "description": "High-end residential duplex in Hyderabad's premier growth corridor featuring modern architecture and precise planning.",
+        "image": "/images/Ongoing 4800 image.jpeg"
+    },
+    {
+        "id": "5000-villa-shankerpally",
+        "title": "5000 SFT Villa",
+        "location": "Shankerpally",
+        "status": "ongoing",
+        "category": "Construction",
+        "metrics": [
+            "5,000 SFT",
+            "5 BHK Villa",
+            "Layout Phase"
+        ],
+        "description": "Premium luxury villa boasting extensive open spaces and engineering precision. Currently in the blueprint stage.",
+        "image": "/images/blueprint.jpg",
+        "isBlueprint": true
+    },
+    {
+        "id": "1800-duplex-villa",
+        "title": "1800 SFT Duplex Villa",
+        "location": "Shankerpally",
+        "status": "completed",
+        "category": "Construction",
+        "metrics": [
+            "1,800 SFT",
+            "Duplex",
+            "Delivered"
+        ],
+        "description": "A testament to quality and timely execution, delivering exceptional residential comfort to exact specifications.",
+        "image": "/images/WhatsApp Image 2026-03-31 at 12.20.09 PM.jpeg"
+    }
+]
