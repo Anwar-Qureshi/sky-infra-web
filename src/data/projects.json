@@ -55,5 +55,26 @@
         ],
         "description": "A testament to quality and timely execution, delivering exceptional residential comfort to exact specifications.",
         "image": "/images/WhatsApp Image 2026-03-31 at 12.20.09 PM.jpeg"
+    },
+    {
+        "id": "shadnagar-road-infra",
+        "title": "Mamidipally Connectivity Project",
+        "location": "Shadnagar, Telangana",
+        "status": "completed",
+        "category": "Government Infrastructure",
+        "metrics": ["500m Linear Pavement", "CC Road Construction", "Mamidipally Sector"],
+        "description": "Executing critical rural transit links with precision-engineered concrete paving. This 500-meter stretch in Mamidipally serves as a durable foundation for community growth and seamless regional accessibility.",
+        "image": "/images/shadnagar-road-completed.jpg"
+    },
+    {
+        "id": "signature-apartment-attapur",
+        "title": "Signature Apartment",
+        "location": "Quadri Hills, Attapur",
+        "status": "ongoing",
+        "category": "Residential Construction",
+        "metrics": ["22,500 SFT", "Luxury Multi-Storey", "Handover 2027"],
+        "description": "A vertical masterpiece redefining high-density luxury in Attapur's elite Quadri Hills sector. This 22,500 SFT development merges neo-classical architectural grandeur with modern structural precision, setting a new benchmark for sophisticated urban living.",
+        "image": "/images/signature-apartment-attapur.jpg"
     }
+
 ]
