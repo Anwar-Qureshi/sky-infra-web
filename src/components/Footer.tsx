@@ -25,7 +25,7 @@ export default function Footer() {
                     <h4 className="font-mono text-accent text-sm mb-6 uppercase tracking-widest">Offices</h4>
                     <address className="not-italic font-sans text-surface/80 leading-relaxed text-sm">
                         Sky Square Infra Head Office<br />
-                        Financial District<br />
+                        Pillar no -213 , Attapur<br />
                         Hyderabad, Telangana<br />
                         India
                     </address>
